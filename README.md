@@ -1,6 +1,6 @@
 # Radsvinn
 
-**Release:** [v0.1.0](https://github.com/0merUfuk/radsvinn/releases/tag/v0.1.0) is a published baseline under the earlier Mercury name. The current source includes later development; see the [changelog](CHANGELOG.md) and [roadmap](docs/ROADMAP.md) for its scope.
+**Release:** [v0.1.0](https://github.com/0merUfuk/radsvinn/releases/tag/v0.1.0) is a published baseline under the previous project name. The current source includes later development; see the [changelog](CHANGELOG.md) and [roadmap](docs/ROADMAP.md) for its scope.
 
 **A coupling-aware AI planner that turns a plain-language request into a validated ticket tree — without ever letting the LLM write your tracker.**
 
